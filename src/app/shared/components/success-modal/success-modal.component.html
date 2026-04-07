@@ -1,0 +1,17 @@
+<div class="ch-modal-success-container">
+    <div class="ch-close">
+        <mat-icon (click)="close()" class="ch-color-blue-dark">close</mat-icon>
+    </div>
+
+    <ng-lottie [options]="options" width="111px" height="111px"/>
+
+    <h2 class="font-size-28 font-bold-400 ch-color-blue-dark text-center">
+        {{data.titleBlue}}
+    </h2>
+    <h3 class="font-size-28 font-bold-600 ch-color-blue-dark text-center">
+        {{data.title}}
+    </h3>
+    <p class="ch-color-gray-dark text-center mt-24">
+        {{data.message}}
+    </p>
+</div>

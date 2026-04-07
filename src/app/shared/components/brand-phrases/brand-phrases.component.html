@@ -1,0 +1,21 @@
+<div class="ch-brand-phrases-container flex-row flex-wrap align-center">
+    <div class="flex-row align-center ch-brand-phrases">
+        <img src="/assets/svg/general/border-left.svg" alt="changan">
+        <swiper-container class="ch-swiper-phrases" autoplay-delay="2500" autoplay-disable-on-interaction="false">
+            @for (item of ['']; track $index) {
+            <swiper-slide>
+                <ng-container *transloco="let t; prefix: 'PHRASES'">
+                    <div class="ch-brand-text">
+                        <p [innerHTML]="t('title')" class="ch-color-blue-dark">
+                        </p>
+                    </div>
+
+                </ng-container>
+            </swiper-slide>
+            }
+        </swiper-container>
+
+    </div>
+
+    <img src="/assets/img/phrases.webp" alt="changan" class="ch-img-phrases">
+</div>

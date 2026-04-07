@@ -1,0 +1,73 @@
+@import '../../../../assets/scss/queries';
+@import '../../../../assets/scss/colors';
+
+.ch-carousel-container {
+    width: 100%;
+    height: fit-content;
+    min-height: 804px;
+    padding: 56px 51px 84px;
+    background-image: url('/assets/img/fondo-vehiculo.webp');
+    background-position: 50% 56%;
+
+    swiper-container {
+        width: 100%;
+        height: 100%;
+    }
+
+    swiper-slide {
+        background: transparent;
+    }
+
+    swiper-slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+
+    swiper-container {
+        width: 100%;
+        height: 300px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    swiper-slide {
+        background-size: cover;
+        background-position: center;
+    }
+
+    .ch-swiper-main {
+        height: 80%;
+        width: 100%;
+    }
+
+    .ch-swiper-thumbs {
+        height: 20%;
+        box-sizing: border-box;
+    }
+
+    .ch-swiper-thumbs swiper-slide {
+        width: 182px;
+        height: 112px;
+        margin: 16px 22px 16px 16px;
+        background-color: #708EC9B2;
+        border-radius: 16px;
+    }
+
+    .ch-swiper-thumbs .swiper-slide-thumb-active {
+        border-bottom: 4px solid $orange;
+        background-color: $blue-light;
+    }
+
+}
+
+@include respond-to(lg) {
+    .ch-carousel-container {
+        padding: 51px 16px;
+
+        .ch-swiper-thumbs swiper-slide {
+            margin: 16px;
+        }
+    }
+}

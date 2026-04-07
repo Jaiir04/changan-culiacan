@@ -1,0 +1,31 @@
+<div class="ch-location-main ch-bg-white">
+    <div class="ch-location-container ch-bg-light flex-row align-center flex-wrap justify-center gap-16">
+        <ng-container *transloco="let t; prefix: 'LOCATION'">
+            <div class="flex-column ch-color-blue-dark ch-location-data gap-16">
+                <h5 [innerHTML]="t('title')">
+                </h5>
+
+                <p class="font-size-24 ch-color-gray-dark">
+                    {{t('text')}}
+                </p>
+
+                <div class="flex-row align-center gap-16 ch-location-btn">
+                    <b>
+                        {{t('howToArrive')}}
+                    </b>
+
+                    <a mat-button class="ch-btn-h48 ch-button-outline ch-border-blue-light ch-color-blue-dark" [href]="urlMaps" target="_blank">
+                        {{t('maps')}}
+                        <mat-icon svgIcon="icNavigation" iconPositionEnd class="ch-btn-icon"></mat-icon>
+                    </a>
+                </div>
+            </div>
+        </ng-container>
+
+        <iframe
+            [src]="url" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            class="ch-maps-container">
+        </iframe>
+    </div>
+</div>

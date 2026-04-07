@@ -1,0 +1,35 @@
+@import '../../../../assets/scss/queries';
+
+.ch-brand-container {
+    width: 100%;
+    min-height: 738px;
+    background-image: url('/assets/img/brand-bg.webp');
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-position: 50% 100%;
+    background-size: cover;
+
+
+    justify-content: end;
+    align-items: center;
+    padding: 44px 15% 44px 16px;
+
+
+    .ch-brand-text-container {
+        
+        width: 100%;
+        max-width: 626px;
+        height: fit-content;
+        padding: 48px;
+        border-radius: 40px;
+        background: #708EC9B2;
+        backdrop-filter: blur(4px);
+    }
+}
+
+@include respond-to(lg) {
+    .ch-brand-container { 
+        justify-content: center;
+        padding: 44px 16px;
+    }
+}

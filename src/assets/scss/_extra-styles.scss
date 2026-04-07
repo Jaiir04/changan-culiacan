@@ -1,0 +1,108 @@
+.flex-row {
+    display: flex;
+    flex-direction: row;
+}
+
+.flex-column{
+    display: flex;
+    flex-direction: column;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+$justify-list: center flex-start flex-end space-between space-around space-evenly;
+$align-list: center flex-start flex-end stretch;
+
+@each $justify in $justify-list {
+    .justify-#{$justify} {
+        justify-content: #{$justify} !important;
+    }
+}
+
+@each $align in $align-list {
+    .align-#{$align} {
+        align-items: #{$align} !important;
+    }
+}
+
+$gap-list: 4 8 12 16 18 20 24 32 34 36 40;
+
+@each $gap in $gap-list {
+    .gap-#{$gap} {
+        gap: #{$gap}px !important;
+    }
+}
+
+
+.text-center {
+    text-align: center;
+}
+
+.text-end {
+    text-align: end;
+}
+
+.text-justify {
+    text-align: justify;
+}
+
+.text-underline {
+    text-decoration: underline;
+}
+
+.text-decoration-none {
+    text-decoration: unset;
+}
+
+.ch-w100 {
+    width: 100%;
+}
+
+.ch-wauto {
+    width: auto;
+}
+
+.ch-h100 {
+    height: 100%;
+}
+
+.ch-pointer {
+    cursor: pointer;
+}
+
+.ch-pointer-not {
+    cursor: not-allowed;
+}
+
+.ch-display-block {
+    display: block;
+}
+
+.ch-display-none {
+    display: none !important;
+}
+
+.ch-relative {
+    position: relative;
+}
+
+.ch-border-none {
+    border: none;
+}
+
+.ch-container-all-center {
+    display: grid;
+    place-items: center;
+}
+
+.ch-max-container {
+    max-width: 600px;
+    margin: 0 auto;
+    ;
+}
+
+.ch-margin-center {
+    margin: 0 auto;
+}

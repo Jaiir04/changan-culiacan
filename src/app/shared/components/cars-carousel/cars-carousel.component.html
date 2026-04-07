@@ -1,0 +1,19 @@
+<div class="ch-carousel-container">
+    <swiper-container class="ch-swiper-thumbs" slides-per-view="auto" free-mode="true" watch-slides-progress="true"
+        center-insufficient-slides="true">
+        @for (car of cars; track $index) {
+        <swiper-slide class="ch-pointer">
+            <img [src]="car.mainImg" />
+        </swiper-slide>
+        }
+    </swiper-container>
+
+    <swiper-container style="--swiper-navigation-color: #fff; --swiper-pagination-color: #fff" class="ch-swiper-main"
+        thumbs-swiper=".ch-swiper-thumbs" space-between="10" navigation="true">
+        @for (car of cars; track $index) {
+        <swiper-slide>
+            <app-car-carousel-item [car]="car"></app-car-carousel-item>
+        </swiper-slide>
+        }
+    </swiper-container>
+</div>

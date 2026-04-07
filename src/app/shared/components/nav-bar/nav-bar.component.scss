@@ -1,0 +1,167 @@
+@import '../../../../assets/scss/queries';
+
+.ch-navbar {
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    position: fixed;
+    width: 100%;
+
+}
+
+.ch-top-navbar {
+    height: 40px;
+    padding: 8px 51px;
+    justify-content: space-between;
+    -webkit-box-shadow: 0px 30px 49px 16px rgba(0,0,0,0.54); 
+    box-shadow: 0px 40px 49px 16px rgba(0,0,0,0.54);
+    .ch-navbar-title {
+        background: conic-gradient(from 180.31deg at 49.91% 53.33%, #0B457F -25.96deg, #0B457F 90deg, #708EC9 176.38deg, #0B457F 334.04deg, #0B457F 450deg);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        text-shadow: 0px 0px 2px 0px #FFFFFF40, 0px 0px 5px 0px #00D9FF33;
+        width: 298px;
+        height: 15px;
+        line-height: 14.63px;
+    }
+
+
+
+    .ch-follow-us {
+        .ch-rs-link {
+            mat-icon {
+                width: 20px;
+                height: 20px;
+            }
+        }
+
+        .ch-contact-link {
+            display: block;
+            margin-left: 18px;
+        }
+
+        @include respond-to(sm) {
+            .ch-contact-link {
+                margin-left: 0px;
+            }
+        }
+
+    }
+
+}
+
+.ch-bottom-navbar {
+    height: 72px;
+    background-color: transparent;
+    padding: 8px 48px 14px 48px;
+    justify-content: space-between;
+    gap: 8px;
+
+
+
+
+    .ch-logo {
+        width: 213px;
+        height: 24px;
+    }
+
+    .ch-navbar-buttons {
+        align-items: center;
+        gap: 40px;
+
+        .ch-navbar-button {
+            font-weight: 500;
+            text-align: center;
+        }
+
+        .ch-menu {
+            display: none;
+        }
+
+        .ch-navbar-is-active {
+            border-bottom: 2px solid;
+            border-radius: 0px 0px 4px 4px;
+
+            span {
+                text-shadow: 0px 0px 8px rgba(0, 255, 234, 0.46);
+            }
+        }
+
+        .ch-navbar-is-active.ch-color-gray {
+            color: #082F57 !important;
+        }
+
+        .ch-navbar-is-active.ch-color-gray {
+            span {
+                text-shadow: none;
+            }
+        }
+    }
+}
+
+.ch-bottom-navbar-white {
+    background-color: white;
+}
+
+@include respond-to(sm) {
+
+    .ch-top-navbar {
+        justify-content: center;
+    }
+
+    .ch-navbar-title {
+        display: none;
+    }
+
+    .ch-contact-link {
+        margin-left: 0px;
+        text-decoration: none;
+        color: unset;
+    }
+
+    .ch-top-navbar {
+        height: 37px;
+        padding: 8px 16px;
+    }
+
+    .ch-bottom-navbar {
+        height: 56px;
+        padding: 16px;
+    }
+
+    .ch-navbar-buttons {
+        display: flex;
+    }
+
+
+}
+
+
+@include respond-to(lg) {
+    .ch-bottom-navbar {
+        .ch-navbar-buttons {
+            .ch-navbar-button {
+                display: none;
+            }
+
+            .ch-menu {
+                display: block;
+            }
+        }
+    }
+}
+
+
+@include respond-to(xs) {
+
+    .ch-navbar-buttons {
+        .ch-navbar-button {
+            display: none;
+        }
+
+        .ch-btn-h40 {
+            display: none;
+        }
+    }
+}

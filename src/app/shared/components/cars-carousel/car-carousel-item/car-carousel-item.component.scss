@@ -1,0 +1,58 @@
+@import './../../../../../assets/scss/queries';
+
+.ch-car-carousel-item {
+    width: 100%;
+    flex-wrap: wrap-reverse;
+    img {
+        width: 100%;
+        max-width: 849px;
+        object-fit: contain;
+    }
+
+    .ch-car-data {
+        .ch-car-logo {
+            max-height: 30px;
+            object-fit: contain;
+            img {
+                width: auto;
+                max-width: 360px;
+                object-fit: scale-down;
+                max-height: 30px;
+            }
+        }
+
+        .ch-btn-video {
+            max-width: 172px;
+            font-size: 13px;
+            padding: 0 2px !important;
+        }
+    }
+}
+
+
+@include respond-to(md) { 
+    .ch-car-carousel-item {
+
+        .ch-car-data {
+            align-items: center;
+
+            .ch-buttons-car {
+                justify-content: center;
+            }
+        }
+    }
+}
+
+@include respond-to(xxl) { 
+    .ch-car-carousel-item {
+        img {
+            width: 100%;
+            max-width: 700px;
+            object-fit: contain;
+        }
+    }
+}
+
+.ch-bg-blue-dark-opacity {
+    box-shadow: 0px 4px 4px 0px #6558F54D;
+}

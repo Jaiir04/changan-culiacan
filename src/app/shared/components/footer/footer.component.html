@@ -1,0 +1,62 @@
+<div class="ch-footer-container-main ch-bg-white">
+    <ng-container *transloco="let t; prefix: 'FOOTER'">
+        <div class="ch-footer-container flex-column ch-color-white font-size-14">
+
+            <div class="flex-row flex-wrap ch-footer-top">
+                <div class="flex-column ch-footer-location">
+                    <mat-icon svgIcon="icChangan" [routerLink]="'/'" class="ch-pointer"></mat-icon>
+
+                    <span>
+                        {{t('location')}}
+                    </span>
+                </div>
+                <div class="flex-column ch-footer-schedules">
+                    <a [href]="t('phone')">
+                        {{t('phoneLabel')}}
+                    </a>
+                    <a [href]="'mailto:'+t('email')">
+                        {{t('email')}}
+                    </a>
+
+                    <p [innerHTML]="t('schedules')"></p>
+                </div>
+                <div class="flex-column ch-footer-rs">
+                    <b>
+                        {{t('followUs')}}
+                    </b>
+                    <div class="flex-row gap-4">
+                        @for (s of social; track s.title) {
+                        <a [href]="s.url" target="_blank" [title]="s.title" class="ch-rs-link ch-icon-link">
+                            <mat-icon [svgIcon]="s.icon+'Light'" class="ch-social-icon">
+                            </mat-icon>
+                        </a>
+                        }
+                    </div>
+                    <p class="font-size-20">
+                        {{t('phrase')}}
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex-row flex-wrap ch-footer-bottom">
+                <a class="ch-color-white" [routerLink]="'/privacidad'">
+                    {{t('privacy')}}
+                </a>
+
+                <!-- TODO: hide terms
+                     <a class="ch-color-white" [routerLink]="'/terminos'">
+                    {{t('terms')}}
+                 </a> -->
+
+                <span>
+                    {{t('cr', { year })}}
+                </span>
+
+                <span>
+                    {{t('version', { version })}}
+                </span>
+            </div>
+
+        </div>
+    </ng-container>
+</div>

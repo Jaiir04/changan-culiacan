@@ -1,0 +1,103 @@
+<div class="ch-contact-container ch-bg-white  flex-row justify-center align-center flex-wrap">
+    <ng-container *transloco="let t; prefix: 'CONTACT'">
+        <div class="ch-contact-info flex-column justify-flex-end align-center gap-32">
+            <div class="flex-column ch-contact-text">
+                <h4 [innerHTML]="t('title')" class="ch-color-blue-dark">
+                </h4>
+                <p class="font-size-18 ch-color-gray">
+                    {{t('text')}}
+                </p>
+            </div>
+            <img src="/assets/img/contact.webp" alt="contacto changan">
+        </div>
+    </ng-container>
+
+    <ng-container *transloco="let t; prefix: 'GENERAL'">
+        <div class="ch-form-container">
+            <form class="ch-contact-form-container flex-column gap-4" [formGroup]="contactForm" (ngSubmit)="submit()">
+                <mat-form-field appearance="outline" class="ch-field-blue ch-field-dark">
+                    <mat-label>{{t('name')}}</mat-label>
+                    <input matInput maxlength="30" formControlName="name">
+                    @if (formsService.invalidField('name', contactForm)) {
+                        <mat-error>
+                            {{t(formsService.fieldError('name', contactForm))}}
+                            {{(formsService.fieldError('name', contactForm) === 'required' ? t('name') : '') | lowercase}}
+                        </mat-error>
+                    }
+                </mat-form-field>
+                <mat-form-field appearance="outline" class="ch-field-blue ch-field-dark">
+                    <mat-label>{{t('lastName')}}</mat-label>
+                    <input matInput formControlName="lastName" maxlength="40">
+                    @if (formsService.invalidField('lastName', contactForm)) {
+                        <mat-error>
+                            {{t(formsService.fieldError('lastName', contactForm))}}
+                            {{(formsService.fieldError('lastName', contactForm) === 'required' ? t('lastName') : '') |
+                            lowercase}}
+                        </mat-error>
+                    }
+                </mat-form-field>
+                <mat-form-field appearance="outline" class="ch-field-blue ch-field-dark">
+                    <mat-label>{{t('phone')}}</mat-label>
+                    <input matInput formControlName="phone" inputmode="numeric" mask="(000) 000 00 00">
+                    @if (formsService.invalidField('phone', contactForm)) {
+                        <mat-error>
+                            {{t(formsService.fieldError('phone', contactForm))}}
+                            {{(formsService.fieldError('phone', contactForm) === 'required' ? t('phone') : '') |
+                            lowercase}}
+                        </mat-error>
+                    }
+                </mat-form-field>
+                <mat-form-field appearance="outline" class="ch-field-blue ch-field-dark">
+                    <mat-label>{{t('email')}}</mat-label>
+                    <input matInput formControlName="email" inputmode="email">
+                    @if (formsService.invalidField('email', contactForm)) {
+                        <mat-error>
+                            {{t(formsService.fieldError('email', contactForm))}}
+                            {{(formsService.fieldError('email', contactForm) === 'required' ? t('phone') : '') |
+                            lowercase}}
+                        </mat-error>
+                    }
+                </mat-form-field>
+   
+
+                <mat-form-field appearance="outline" class="ch-field-blue ch-field-dark">
+                    <mat-label>{{t('message')}}</mat-label>
+                    <textarea matInput formControlName="message"></textarea>
+                    @if (formsService.invalidField('message', contactForm)) {
+                        <mat-error>
+                         
+                            {{
+                                (formsService.fieldError('message', contactForm) === 'required' ? 
+                                t('message') : '') |
+                                lowercase
+                            }}
+                        </mat-error>
+                    }
+                </mat-form-field>
+
+                <mat-checkbox formControlName="privacy" color="primary" class="ch-field-dark">
+                    <span class="">
+                        {{t('accept')}}
+                    </span>
+                    <a [routerLink]="'/privacidad'" target="_blank" class="ch-color-blue text-underline">
+                        {{t('privacy')}}
+                    </a>
+                    TODO: hide terms 
+                        <span class="">{{ t('and')}}</span>
+                    <a [routerLink]="'/terminos'" target="_blank" class="ch-color-blue text-underline">
+                        {{t('terms')}}
+                    </a>
+
+                </mat-checkbox>
+
+                <re-captcha formControlName="captcha" name="captcha" required [siteKey]="siteKey"></re-captcha>
+
+                <button mat-flat-button color="accent" type="submit" class="ch-submit-btn ch-btn-h48 mt-16"
+                    [ngClass]="{'ch-btn-disabled': contactForm.invalid}">
+                    {{t('send')}}
+                </button>
+            </form>
+
+        </div>
+    </ng-container>
+</div>

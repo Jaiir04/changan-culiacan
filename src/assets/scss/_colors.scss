@@ -1,0 +1,253 @@
+/* For use in src/lib/core/theming/_palette.scss */
+
+
+$md-primary: (
+  50:  #fff3e0,
+  100: #ffe0b2,
+  200: #ffcc80,
+  300: #ffb74d,
+  400: #fcb246,
+  500: #faaa3c,
+  600: #f29e35,
+  700: #e78f2b,
+  800: #dd8122,
+  900: #cb6813,
+  A100: #ffefcf,
+  A200: #ffd59c,
+  A400: #ffb95c,
+  A700: #ffa62f,
+  contrast: (
+    50:  #353535,
+    100: #353535,
+    200: #353535,
+    300: #353535,
+    400: #353535,
+    500: #353535,
+    600: #353535,
+    700: #ffffff,
+    800: #ffffff,
+    900: #ffffff,
+    A100: #353535,
+    A200: #353535,
+    A400: #353535,
+    A700: #353535
+  )
+);
+
+$md-accent: (
+    50:  #f4f9fc,
+  100: #dcebf5,
+  200: #c5deef,
+  300: #b3cfe4, // Base color
+  400: #99bddc,
+  500: #80aad4,
+  600: #6597c8,
+  700: #4b84bb,
+  800: #2f71ae,
+  900: #005495,
+  A100: #d1eaff,
+  A200: #a8d7ff,
+  A400: #7ac0ff,
+  A700: #61b3ff,
+  contrast: (
+    50:  #000000,
+    100: #000000,
+    200: #000000,
+    300: #000000,
+    400: #000000,
+    500: #000000,
+    600: #ffffff,
+    700: #ffffff,
+    800: #ffffff,
+    900: #ffffff,
+    A100: #000000,
+    A200: #000000,
+    A400: #000000,
+    A700: #000000
+  )
+);
+
+$md-warn: (
+    50 : #fae7e6,
+    100 : #f2c3c0,
+    200 : #ea9c96,
+    300 : #e1746b,
+    400 : #da564c,
+    500 : #d4382c,
+    600 : #cf3227,
+    700 : #c92b21,
+    800 : #c3241b,
+    900 : #b91710,
+    A100 : #ffe9e8,
+    A200 : #ffb7b5,
+    A400 : #ff8682,
+    A700 : #ff6d69,
+    contrast: (
+        50 : #ffffff,
+        100 : #ffffff,
+        200 : #ffffff,
+        300 : #ffffff,
+        400 : #ffffff,
+        500 : #ffffff,
+        600 : #ffffff,
+        700 : #ffffff,
+        800 : #ffffff,
+        900 : #ffffff,
+        A100 : #ffffff,
+        A200 : #ffffff,
+        A400 : #ffffff,
+        A700 : #ffffff,
+    )
+);
+
+
+
+
+$blue-light: #B3CFE4;
+$blue-dark: #0B457F;
+$blue: #0F87FF;
+$blue-secondary: #0B457F;
+$orange: #faaa3c;
+$light: #F4F9FD;
+$gray-light: #DDE1E1;
+$gray-dark: #3C4650;
+$gray: #5F7891;
+$white: #FFFFFF;
+$error: #fa5d52;
+$violet: #708EC9;
+
+.ch-color-blue-light {
+    color: $blue-light !important;
+}
+
+.ch-bg-blue-light {
+    background-color: $blue-light !important;
+}
+
+.ch-bg-blue-light {
+    background-color: $blue-light !important;
+}
+
+.ch-color-blue-dark {
+    color: $blue-dark !important;
+}
+
+.ch-bg-blue-dark {
+    background-color: $blue-dark;
+}
+
+.ch-bg-blue-dark-opacity {
+    background-color: #0B457F4D !important;
+}
+
+.ch-color-blue {
+    color: $blue !important;
+}
+
+.ch-bg-blue {
+    background-color: $blue;
+}
+
+.ch-color-blue-secondary {
+    color: $blue-secondary;
+}
+
+.ch-bg-blue-secondary {
+    background-color: $blue-secondary;
+}
+
+.ch-color-orange {
+    color: $orange;
+}
+
+.ch-bg-orange {
+    background-color: $orange;
+}
+
+.ch-color-light {
+    color: $light;
+}
+
+.ch-bg-light {
+    background-color: $light;
+}
+
+.ch-color-gray-light {
+    color: $gray-light;
+}
+
+.ch-bg-gray-light {
+    background-color: $gray-light;
+}
+
+.ch-color-gray-dark {
+    color: $gray-dark;
+}
+
+.ch-bg-gray-dark {
+    background-color: $gray-dark;
+}
+
+.ch-color-gray {
+    color: $gray;
+}
+
+.ch-bg-gray {
+    background-color: $gray;
+}
+
+.ch-color-white {
+    color: $white !important;
+}
+
+.ch-bg-white {
+    background-color: $white;
+}
+
+.ch-border-blue-light {
+    border-color: $blue-light !important;
+}
+
+.ch-border-blue-dark {
+    border-color: $blue-dark !important;
+}
+
+.ch-border-blue {
+    border-color: $blue !important;
+}
+
+.ch-border-blue-secondary {
+    border-color: $blue-secondary !important;
+}
+
+.ch-border-orange {
+    border-color: $orange !important;
+}
+
+.ch-border-light {
+    border-color: $light !important;
+}
+
+.ch-border-gray-light {
+    border-color: $gray-light !important;
+}
+
+.ch-border-gray-dark {
+    border-color: $gray-dark !important;
+}
+
+.ch-border-gray {
+    border-color: $gray !important;
+}
+
+.ch-border-white {
+    border-color: $white !important;
+}
+
+.ch-color-violet {
+    color: $violet;
+}
+
+.ch-bg-violet {
+    background-color: $violet;
+}

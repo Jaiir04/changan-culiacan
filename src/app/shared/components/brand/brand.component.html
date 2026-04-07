@@ -1,0 +1,14 @@
+<div class="ch-brand-container flex-row">
+
+    <ng-container *transloco="let t; prefix: 'BRAND'">
+        <div class="ch-brand-text-container flex-column ch-color-white gap-32">
+            <h2 [innerHTML]="t('title')" class="font-size-32">
+            </h2>
+
+            <p class="font-size-20">
+                {{t('text')}}
+            </p>
+        </div>
+    </ng-container>
+
+</div>

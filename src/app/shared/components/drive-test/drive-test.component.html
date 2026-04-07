@@ -1,0 +1,99 @@
+<div class="ch-drive-test-container ch-bg-violet flex-row justify-center align-center flex-wrap">
+    <ng-container *transloco="let t; prefix: 'TEST'">
+        <div class="flex-column ch-test-drive-text ch-color-white">
+            <h3 [innerHTML]="t('title')">
+            </h3>
+            <p class="font-size-18">
+                {{t('text')}}
+            </p>
+
+        </div>
+    </ng-container>
+
+    <ng-container *transloco="let t; prefix: 'GENERAL'">
+        <div class="ch-form-container">
+            <form class="ch-drive-test-form-container ch-bg-blue-dark flex-column gap-4" [formGroup]="testDriveForm"
+                (ngSubmit)="submit()">
+                <mat-form-field appearance="outline" class="ch-field-blue">
+                    <mat-label>{{t('name')}}</mat-label>
+                    <input matInput maxlength="30" formControlName="name">
+                    @if (formsService.invalidField('name', testDriveForm)) {
+                    <mat-error>
+                        {{t(formsService.fieldError('name', testDriveForm))}}
+                        {{(formsService.fieldError('name', testDriveForm) === 'required' ? t('name') : '') | lowercase}}
+                    </mat-error>
+                    }
+                </mat-form-field>
+                <mat-form-field appearance="outline" class="ch-field-blue">
+                    <mat-label>{{t('lastName')}}</mat-label>
+                    <input matInput formControlName="lastName" maxlength="40">
+                    @if (formsService.invalidField('lastName', testDriveForm)) {
+                    <mat-error>
+                        {{t(formsService.fieldError('lastName', testDriveForm))}}
+                        {{(formsService.fieldError('lastName', testDriveForm) === 'required' ? t('lastName') : '') |
+                        lowercase}}
+                    </mat-error>
+                    }
+                </mat-form-field>
+                <mat-form-field appearance="outline" class="ch-field-blue">
+                    <mat-label>{{t('phone')}}</mat-label>
+                    <input matInput formControlName="phone" inputmode="numeric" mask="(000) 000 00 00">
+                    @if (formsService.invalidField('phone', testDriveForm)) {
+                    <mat-error>
+                        {{t(formsService.fieldError('phone', testDriveForm))}}
+                        {{(formsService.fieldError('phone', testDriveForm) === 'required' ? t('phone') : '') |
+                        lowercase}}
+                    </mat-error>
+                    }
+                </mat-form-field>
+                <mat-form-field appearance="outline" class="ch-field-blue">
+                    <mat-label>{{t('email')}}</mat-label>
+                    <input matInput formControlName="email" inputmode="email">
+                    @if (formsService.invalidField('email', testDriveForm)) {
+                    <mat-error>
+                        {{t(formsService.fieldError('email', testDriveForm))}}
+                        {{(formsService.fieldError('email', testDriveForm) === 'required' ? t('phone') : '') |
+                        lowercase}}
+                    </mat-error>
+                    }
+                </mat-form-field>
+
+                <mat-form-field appearance="outline" class="ch-field-blue">
+                    <mat-label>{{t('model')}}</mat-label>
+                    <mat-select formControlName="model">
+                        @for (car of cars; track $index) {
+                            <mat-option [value]="car.name | uppercase">
+                                {{car.name | uppercase}}
+                            </mat-option>
+                        }
+                    </mat-select>
+                  </mat-form-field>
+
+                <mat-checkbox formControlName="privacy" color="primary" class="ch-color-white">
+                    <span class="ch-color-white">
+                        {{t('accept')}}
+                    </span>
+                    <a [routerLink]="'/privacidad'" target="_blank" class="ch-color-orange text-underline">
+                        {{t('privacy')}}
+                    </a>
+                   <!-- TOO: hide terms
+                     <span class="ch-color-white">{{ t('and')}}</span>
+                    <a [routerLink]="'/terminos'" target="_blank" class="ch-color-blue text-underline">
+                        {{t('terms')}}
+                    </a> -->
+
+                </mat-checkbox>
+
+                <re-captcha formControlName="captcha" name="captcha" required [siteKey]="siteKey"></re-captcha>
+
+                <button mat-flat-button color="accent" type="submit" class="ch-submit-btn ch-btn-h48 mt-16"
+                    [ngClass]="{'ch-btn-disabled': testDriveForm.invalid}">
+                    {{t('send')}}
+                </button>
+            </form>
+
+        </div>
+    </ng-container>
+
+
+</div>

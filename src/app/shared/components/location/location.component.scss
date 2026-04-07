@@ -1,0 +1,74 @@
+@import '../../../../assets/scss/queries';
+
+.ch-location-main {
+    .ch-location-container {
+        width: 100%;
+        height: fit-content;
+        min-height: 702px;
+        padding: 56px 48px;
+        border-radius: 64px 64px 0px 0px;
+
+        .ch-location-data {
+            width: 100%;
+            max-width: 500px;
+
+            h5 {
+                font-size: 44px;
+                font-weight: 400;
+            }
+
+            p {
+                line-height: 48px;
+            }
+
+            .ch-location-btn {
+                .ch-button-outline {
+                    background-color: #708EC91A;
+                    box-shadow: 0px 4px 4px 0px #6558F54D;
+
+                }
+            }
+        }
+
+        .ch-maps-container {
+            width: 100%;
+            max-width: 816px;
+            height: 591px;
+            border: none;
+            border-radius: 2px;
+        }
+    }
+}
+
+@include respond-to(md) {
+    .ch-location-main {
+        .ch-location-container {
+            padding: 56px 28px;
+
+            .ch-location-data {
+                h5 {
+                    font-size: 36px;
+                    font-weight: 400;
+                }
+            }
+
+            .ch-maps-container {
+                max-width: 672px;
+                height: 440px;
+            }
+        }
+    }
+}
+
+@include respond-to(xxl) {
+    .ch-location-main {
+        .ch-location-container {
+            padding: 56px 28px;
+
+            .ch-maps-container {
+                max-width: 656px;
+                height: 475px;
+            }
+        }
+    }
+}

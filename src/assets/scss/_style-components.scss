@@ -1,0 +1,97 @@
+@import "./colors";
+
+a:hover {
+    transform: scale(1.01);
+}
+
+a {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.ch-icon-link:hover {
+    transform: scale(1.1);
+    rotate: 5deg;
+}
+
+.ch-main-container {
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1920px;
+}
+
+.ch-btn-h40 {
+    height: 40px !important;
+}
+
+.ch-btn-h48 {
+    height: 48px !important;
+}
+
+.ch-button-outline {
+    border-width: 2px !important;
+    border-style: solid !important;
+    color: white !important;
+    border-radius: 8px !important;
+}
+
+button {
+    border-radius: 8px !important;
+}
+
+.mat-mdc-button, .mat-mdc-unelevated-button {
+    border-radius: 8px;
+    font-weight: 400 !important;
+}
+
+button:hover {
+    transform: scale(1.01);
+}
+
+.ch-button-round {
+    border-radius: 24px !important;
+}
+
+.ch-btn-icon {
+    width: 24px !important;
+    min-width: 24px !important;
+    height: 24px !important;
+}
+
+.ch-btn-disabled {
+    opacity: 0.5;
+    cursor: not-allowed !important;
+}
+
+.ch-btn-disabled:hover {
+    transform: none;
+}
+
+.ch-pulse-btn {
+    outline-style: solid !important;
+    outline-width: 1.5px !important;
+    outline-offset: 3px !important;
+    outline-color: transparent;
+    -moz-animation: pulse 1.5s infinite;
+    -webkit-animation: pulse 1.5s infinite;
+    animation: pulse 1.5s infinite;
+
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 $orange;
+        outline-color: transparent;
+    }
+
+
+    70% {
+        box-shadow: 0 0 0 10px rgba(88, 120, 243, 0);
+        outline-color: $orange;
+    }
+
+    100% {
+        box-shadow: 0 0 0 50px rgba(88, 120, 243, 0);
+        outline-color: transparent;
+    }
+}

@@ -1,0 +1,196 @@
+// Custom Theming for Angular Material
+// For more information: https://material.angular.io/guide/theming
+@use '@angular/material' as mat;
+// Plus imports for other components in your app.
+@import "./assets/scss/fonts";
+@import "./assets/scss/style-components";
+@import "./assets/scss/margins";
+@import "./assets/scss/extra-styles";
+@import "./assets/scss/colors";
+@import "./assets/scss/queries";
+@import 'swiper/scss';
+
+// Include the common styles for Angular Material. We include this here so that you only
+// have to load a single css file for Angular Material in your app.
+// Be sure that you only ever include this mixin once!
+@include mat.core();
+
+// Define the palettes for your theme using the Material Design palettes available in palette.scss
+// (imported above). For each palette, you can optionally specify a default, lighter, and darker
+// hue. Available color palettes: https://material.io/design/color/
+$Alerta_Landing-primary: mat.define-palette($md-primary);
+$Alerta_Landing-accent: mat.define-palette($md-accent);
+
+// The warn palette is optional (defaults to red).
+$Alerta_Landing-warn: mat.define-palette($md-warn);
+
+// Create the theme object. A theme consists of configurations for individual
+// theming systems such as "color" or "typography".
+$Alerta_Landing-theme: mat.define-light-theme((color: (primary: $Alerta_Landing-primary,
+        accent: $Alerta_Landing-accent,
+        warn: $Alerta_Landing-warn,
+      ),
+      typography: mat.define-typography-config($font-family: "Montserrat",
+      ),
+      density: 0));
+
+// Include theme styles for core and each component used in your app.
+// Alternatively, you can import and @include the theme mixins for each component
+// that you are using.
+@include mat.all-component-themes($Alerta_Landing-theme);
+
+/* You can add global styles to this file, and also import other style files */
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat",
+    "Helvetica Neue",
+    sans-serif;
+  background-color: $violet;
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+/* MATERIAl */
+
+mat-form-field {
+  font-size: 18px !important;
+}
+
+.ch-field-blue .mat-mdc-text-field-wrapper {
+  background-color: #59ACFF1A !important;
+}
+
+.ch-field-blue {
+
+  .mat-mdc-select-value-text,
+  .mat-mdc-select-arrow {
+    color: $white !important;
+  }
+}
+
+
+.mdc-text-field--outlined:not(.mdc-text-field--disabled) .mdc-floating-label,
+.mdc-text-field--outlined:not(.mdc-text-field--disabled) .mdc-floating-label--float-above {
+  color: white !important;
+}
+
+.mdc-text-field__input {
+  color: white !important;
+}
+
+
+.ch-field-dark {
+
+  .mdc-text-field--outlined:not(.mdc-text-field--disabled) .mdc-floating-label,
+  .mdc-text-field--outlined:not(.mdc-text-field--disabled) .mdc-floating-label--float-above {
+    color: black !important;
+  }
+
+  .mdc-text-field__input {
+    color: black !important;
+  }
+}
+
+
+.mdc-text-field--outlined {
+  .mat-mdc-form-field-flex {
+
+    /* Customizing the border color of the leading, notch, and trailing parts */
+    .mdc-notched-outline__leading {
+      border-color: $blue-light !important;
+    }
+
+    .mdc-notched-outline__notch {
+      border-color: $blue-light !important;
+      border-left: 0px !important;
+    }
+
+    .mdc-notched-outline__trailing {
+      border-color: $blue-light !important;
+    }
+  }
+
+  /* Customizing the input text color */
+  .mat-mdc-form-field-flex .mat-mdc-form-field-infix .mdc-text-field__input {
+    color: white;
+  }
+
+  /* Focused state customization */
+  .mdc-text-field--focused,
+  .mdc-notched-outline--notched {
+    .mdc-notched-outline__leading {
+      border-color: $blue !important;
+    }
+
+    .mdc-notched-outline__notch {
+      border-color: $blue !important;
+    }
+
+    .mdc-notched-outline__trailing {
+      border-color: $blue !important;
+    }
+  }
+
+
+  :focus-within .mdc-notched-outline,
+  :focus-within .mdc-notched-outline__leading,
+  :focus-within .mdc-notched-outline__trailing {
+    border-color: $blue !important;
+  }
+}
+
+.mdc-checkbox .mdc-checkbox__native-control:enabled:not(:checked):not(:indeterminate):not([data-indeterminate=true])~.mdc-checkbox__background {
+  border-color: $white !important;
+  background-color: transparent;
+}
+
+.ch-field-dark {
+  .mdc-checkbox .mdc-checkbox__native-control:enabled:not(:checked):not(:indeterminate):not([data-indeterminate=true])~.mdc-checkbox__background {
+    border-color: black !important;
+    background-color: transparent;
+  }
+}
+
+.ch-snackbar-success {
+  background-color: $blue-light;
+  --mdc-snackbar-container-color: $blue-light !important;
+  --mdc-snackbar-supporting-text-color: white;
+  --mat-mdc-snack-bar-button-color: white;
+}
+
+
+.ch-snackbar-error {
+  background-color: $error;
+  --mdc-snackbar-container-color: $error !important;
+  --mdc-snackbar-supporting-text-color: white;
+  --mat-mdc-snack-bar-button-color: white;
+}
+
+.ch-gallery-dialog {
+  .mat-mdc-dialog-container .mdc-dialog__surface {
+    background-color: #020E20CC !important;
+  }
+}
+
+.mat-mdc-form-field-error {
+  color: $error !important;
+  font-weight: 500;
+}
+
+.ch-success-dialog {
+  .mat-mdc-dialog-container .mdc-dialog__surface {
+    border-radius: 10px;
+  }
+}
+
+/* MATERIAl */

@@ -1,0 +1,68 @@
+<ng-container *transloco="let t; prefix: 'NAVBAR'">
+
+    <div class="flex-column ch-w100 ch-main-container ch-navbar">
+        <div class="ch-top-navbar ch-bg-blue-light flex-row align-center">
+             <h1 class="no-margin ch-navbar-title font-size-12">
+                {{t('title')}}
+             </h1>
+
+             <div class="flex-row align-center ch-color-blue-dark font-bold-500 ch-follow-us gap-18">
+                <span>
+                {{t('followUs')}}
+                </span>
+
+                @for (s of social; track $index) {
+                    <a [href]="s.url" target="_blank" [title]="s.title" class="ch-rs-link ch-icon-link">
+                        <mat-icon [svgIcon]="s.icon">
+                        </mat-icon>
+                    </a>
+                }
+                
+                <a [routerLink]="''" [fragment]="'contacto'" class="ch-contact-link ch-color-blue-dark">
+                    {{t('contactUs')}}
+                </a>
+             </div>
+        </div>
+
+        <div class="ch-bottom-navbar flex-row align-center" [ngClass]="{'ch-bottom-navbar-white': changeBgColor()}">
+    
+            <mat-icon [svgIcon]="!changeBgColor() ? 'icChangan': 'icChanganDark'" class="ch-logo ch-pointer" [routerLink]="'/'" (click)="scrollTop()">
+            </mat-icon>
+
+            <div class="flex-row ch-navbar-buttons">
+                @for (btn of navBarBtns; track $index) {
+                    <a [routerLink]="''" class="ch-navbar-button ch-border-orange"
+                       [fragment]="btn.url" [title]="btn.title"
+                       [ngClass]="changeBgColor() ? 'ch-color-gray' : 'ch-color-white'"
+                       [ngClass]="{
+                        'ch-color-gray': changeBgColor(),
+                        'ch-color-white' : !changeBgColor(),
+                        'ch-navbar-is-active': btn.url === currentSection()
+                        }">
+                        <span>{{t(btn.text)}}</span>
+                    </a>
+                }
+                <button mat-flat-button color="primary" class="ch-btn-h40 ch-pulse-btn" [routerLink]="''" [fragment]="'prueba'">
+                    {{t('driveTest')}}
+                </button>
+
+
+                <button mat-icon-button class="ch-menu" [matMenuTriggerFor]="beforeMenu">
+                    <mat-icon [ngClass]="changeBgColor() ? 'ch-color-blue-dark': 'ch-color-white'">
+                        menu
+                    </mat-icon>
+                </button>
+                <mat-menu #beforeMenu="matMenu" xPosition="before" yPosition="below">
+                    @for (btn of navBarBtns; track $index) {
+                        <a [routerLink]="''" class="ch-color-blue-dark" 
+                           [title]="btn.title" [fragment]="btn.url"
+                           mat-menu-item>
+                            <span>{{t(btn.text) | titlecase}}</span>
+                        </a>
+                    }
+                </mat-menu>
+            </div>
+        </div>
+    </div>
+
+</ng-container>

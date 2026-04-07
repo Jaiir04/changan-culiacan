@@ -1,0 +1,97 @@
+{
+    "GENERAL": {
+        "title": "Changan",
+        "name": "Nombre(s)",
+        "lastName": "Apellido(s)",
+        "phone": "Teléfono de contacto",
+        "email": "Correo electrónico",
+        "accept": "Acepto el",
+        "terms": "Términos y Condiciones",
+        "privacy": "Aviso de Privacidad",
+        "and": "y",
+        "send": "Enviar",
+        "model": "Modelo de interés",
+        "message": "Déjanos un mensaje",
+        "required": "Ingresa tu ",
+        "lettersInvalid": "Ingrese únicamente letras",
+        "defaultError": "Algo salió mal, intenta de nuevo",
+        "defaultErrorSimple": "Algo salió mal",
+        "select": "Seleccione un ",
+        "selectA": "Seleccione una ",
+        "selectThe": "Seleccione los ",
+        "enterThe": "Ingrese el ",
+        "enterA": "Ingrese la ",
+        "enterThe2": "Ingrese los ",
+        "minlength": "Ingrese mínimo 2 caracteres",
+        "emailInvalid": "Utiliza un formato válido de correo. Ej: usuario@ejemplo.com",
+        "registerSuccess": "Registro exitoso. Uno de nuestros asesores se pondrá en contacto con usted pronto.",
+        "contactMessageTitle": "¡Gracias por ponerte en contacto!",
+        "contactMessageTitle2": "Hemos enviado tu solicitud",
+        "contactMessage": "Nuestro equipo se pondrá en contacto contigo lo más pronto posible. Mantente al tanto de tu correo electrónico o número de teléfono estos serán los medios que utilizaremos para dar seguimiento a tu solicitud."
+    },
+    "ERRORS": {},
+    "NAVBAR": {
+        "title": "SMART YOUR FUTURE",
+        "followUs": "SÍGUENOS",
+        "contactUs": "CONTÁCTANOS",
+        "ourModels": "NUESTROS MODELOS",
+        "aboutUs": "ACERCA DE CHANGAN",
+        "postSale": "POSTVENTA",
+        "driveTest": "Prueba de manejo"
+    },
+    "HOME": {
+        "security": "<b>TECNOLOGÍA Y</b><br> SEGURIDAD DE VANGUARDIA",
+        "design": "DISEÑO<br><b>INNOVADOR Y DINÁMICO</b>",
+        "interface": "<b>INTERFAZ INTELIGENTE</b><br>CONDUCTOR VEHÍCULO",
+        "quality": "ALTA CALIDAD<br><b>A TU ALCANCE</b>"
+    },
+    "MODELS": {
+        "from": "Desde",
+        "technicalFile": "Ficha técnica",
+        "driveTest": "Prueba de manejo",
+        "videoPromo": "Video promo",
+        "gallery": "Galería de fotos"
+    },
+    "BRAND": {
+        "title": "CHANGAN es sinónimo de Seguridad y Calidad<span class='ch-color-orange'>.</span>",
+        "text": "Es hoy una marca de trayectoria respaldada en más de 160 años de historia, 35 de los cuales ha estado enfocada en la fabricación de vehículos que combinan a la perfección un innovador concepto de diseño junto a una propuesta tecnológica de punta; todo lo cual ha convertido a CHANGAN en un líder mundial indiscutible en la fabricación y comercialización de automóviles."
+    },
+    "TEST": {
+        "title": "SOLICITA UNA <b>PRUEBA DE MANEJO</b><span class='ch-color-orange'>.</span>",
+        "text": "Porque no hay nada que se compare con la experiencia de manejar, te invitamos a solicitar tu prueba de manejo, solo llena el formulario y nos pondremos en contacto contigo."
+    },
+    "CONTACT": {
+        "title": "<b>CONTÁCTANOS</b><span class='ch-color-orange'>.</span>",
+        "text": "Por favor ingresa tus datos, para que uno de nuestros expertos Changan se comunique contigo en el menor tiempo posible."
+    },
+    "LOCATION": {
+        "title": "<b>VISÍTANOS</b><span class='ch-color-orange'>.</span><br>Y VIVE LA MEJOR EXPERIENCIA",
+        "text": "Blvd. Emiliano Zapata y Pascual Orozco, Los Pinos, C.P. 80128, Culiacán Rosales, Sinaloa.",
+        "howToArrive": "¿Cómo llegar?",
+        "maps": "Google maps"
+    },
+    "FOOTER": {
+        "location": "Blvd. Emiliano Zapata y Pascual Orozco, Los Pinos, C.P. 80128, Culiacán Rosales, Sinaloa.",
+        "phone": "tel:+526676010330",
+        "phoneLabel": "+52 (667) 601 0330",
+        "email": "ventas@changanculiacan.mx",
+        "schedules": "<b>Horarios de atención</b><br>Lunes a viernes de 8:00 a.m. a 7:00 p.m.<br>Sábado de 8:00 a.m. a 6:00 p.m.<br>Domingo de 10:00 a.m. a 5:00 p.m.",
+        "followUs": "SÍGUENOS",
+        "phrase": "Conduciendo el futuro, inspirando el presente.",
+        "cr": "® {{year}} Changan auto. Todos los derechos reservados",
+        "version": "{{version}} Sitio diseñado por Bambú Mobile",
+        "terms": "Términos y Condiciones",
+        "privacy": "Aviso de Privacidad"
+    },
+    "POSTSALE": {
+        "title": "<b>TU SATISFACCIÓN</b><span class='ch-color-orange'>.</span><br>ES NUESTRA PRIORIDAD",
+        "text": "En Changan tu satisfacción total es una prioridad.<br> Para ello nuestro servicio post venta te acompaña en todo momento con un respaldo técnico de expertos profesionales de la marca. Queremos que tu experiencia Changan sea siempre memorable.",
+        "service": "SERVICIO POSTVENTA",
+        "phoneLabel": "<b>Tel.</b> +52 (667) 601 0330",
+        "phone": "tel:+526676010330",
+        "schedules": "<b>Horarios de atención</b><br>Lunes a viernes de 8:00 a.m. a 6:00 p.m.<br>Sábado de 8:00 a.m. a 1:00 p.m.<br>Domingo Cerrado."
+    },
+    "PHRASES": {
+        "title": "<b>CHANGAN</b><span class='ch-color-orange'>.</span><br>SMART YOUR FUTURE"
+    }
+}

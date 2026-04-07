@@ -1,0 +1,35 @@
+<app-nav-bar></app-nav-bar>
+
+<div class="ch-main-container">
+  <video class="ch-banner-home" [src]="itsMobile() ? URLS_VIDEOS.main_resp : URLS_VIDEOS.main" autoPlay loop
+    controlsList="nodownload" playsinline webkit-playsinline [muted]="true"></video>
+
+  <ng-container *transloco="let t; prefix: 'HOME'">
+    <div class="flex-row flex-wrap ch-home-characteristics">
+      @for (item of ['security', 'design', 'interface', 'quality'];
+      track $index) {
+      <div class="ch-home-characteristics-item">
+        <mat-icon svgIcon="icBorderLeft"></mat-icon>
+        <p [innerHTML]="t(item)" class="text-center ch-color-white"></p>
+        <mat-icon svgIcon="icBorderRight"></mat-icon>
+      </div>
+      }
+    </div>
+  </ng-container>
+
+  <app-cars-carousel id="modelos"></app-cars-carousel>
+
+  <app-brand-phrases></app-brand-phrases>
+
+  <app-brand id="nosotros"></app-brand>
+
+  <app-drive-test id="prueba"></app-drive-test>
+
+  <app-post-sale id="post-venta"></app-post-sale>
+
+  <app-location></app-location>
+
+  <app-contact id="contacto"></app-contact>
+
+  <app-footer></app-footer>
+</div>

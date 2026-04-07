@@ -1,0 +1,28 @@
+.no-margin {
+    margin: 0px !important;
+}
+
+.no-padding {
+    padding: 0px !important;
+}
+
+.no-padding-top {
+    padding-top: 0px !important;
+}
+
+//TOP
+
+$margin-list: 4 8 12 16 20 24 32;
+
+@each $mt in $margin-list {
+    .mt-#{$mt} {
+        margin-top: #{$mt}px;
+    }
+}
+
+@each $mb in $margin-list {
+    .mb-#{$mb} {
+        margin-bottom: #{$mb}px;
+    }
+}
+

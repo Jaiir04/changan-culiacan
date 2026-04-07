@@ -1,0 +1,24 @@
+.ch-gallery-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 48px 24px 24px;
+    border-radius: 8px;
+    position: relative;
+
+    .ch-close {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        mat-icon {
+            color: white;
+            cursor: pointer;
+        }
+    }
+    .ch-gallery {
+        width: 100%;
+        height: 100%;
+    }
+}

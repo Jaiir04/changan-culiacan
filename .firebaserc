@@ -1,0 +1,17 @@
+{
+  "projects": {
+    "default": "alerta-culiacan"
+  },
+  "targets": {
+    "alerta-culiacan": {
+      "hosting": {
+        "prod": [
+          "alerta-culiacan"
+        ],
+        "qa": [
+          "alerta-culiacan-dev"
+        ]
+      }
+    }
+  }
+}

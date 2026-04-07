@@ -1,0 +1,84 @@
+@import '../../../../assets/scss/queries';
+
+.ch-contact-container {
+    width: 100%;
+    height: fit-content;
+    min-height: 802px;
+    padding: 16px 21px 0px;
+    gap: 58px;
+
+    .ch-contact-info {
+        height: fit-content;
+        min-height: 791px;
+
+        .ch-contact-text {
+            max-width: 469px;
+            gap: 18px;
+
+            h4 {
+                font-size: 48px;
+            }
+        }
+
+        img {
+            width: 100%;
+            max-width: 350px;
+
+        }
+    }
+
+    .ch-form-container {
+
+        width: 100%;
+        max-width: 644px;
+        min-width: 328px;
+        height: fit-content;
+        min-height: 791px;
+        display: flex;
+        align-items: flex-end;
+
+        .ch-contact-form-container {
+            width: 100%;
+            height: fit-content;
+            min-height: 697px;
+            padding: 96px 56px 72px 56px;
+            border-radius: 128px 128px 0px 0px;
+            background: #59ACFF1A;
+            backdrop-filter: blur(2px);
+
+            .ch-submit-btn {
+                width: 121px;
+            }
+        }
+    }
+
+}
+
+@include respond-to(md) {
+    .ch-contact-container {
+        gap: 32px;
+
+        .ch-contact-info {
+            .ch-contact-text {
+                h4 {
+                    font-size: 32px;
+                }
+            }
+
+            min-height: auto;
+
+            img {
+                display: none;
+
+            }
+        }
+
+        .ch-form-container {
+            min-height: 715px;
+            .ch-contact-form-container {
+                padding: 96px 24px 72px;
+            }
+        }
+
+    }
+}

@@ -1,0 +1,143 @@
+@import '../../../../assets/scss/queries';
+
+.ch-brand-phrases-container {
+    width: 100%;
+    border-radius: 64px 64px 0px 0px;
+    background-color: #F4F9FD;
+    padding: 48px 24px 24px 24px;
+    gap: 60px;
+    justify-content: center;
+    margin-top: -48px;
+
+    .ch-brand-phrases {
+        width: 100%;
+        max-width: 647px;
+        gap: 16px;
+
+        img {
+            width: 58px;
+            height: 293px;
+        }
+    }
+
+    .ch-img-phrases {
+        width: 100%;
+        max-width: 642px;
+        border-radius: 45% 0% 0% 45%;
+    }
+}
+
+.ch-swiper-phrases {
+    width: 100%;
+    max-width: 573px;
+    height: 300px;
+
+    swiper-slide {
+        display: flex;
+        align-items: center;
+
+        .ch-brand-text {
+            font-size: 48px;
+            font-weight: 300;
+        }
+    }
+}
+
+@include respond-to(xxl) {
+    .ch-brand-phrases-container {
+        padding: 48px 18px 24px;
+        .ch-brand-phrases {
+            max-width: 570px;
+        }
+
+        .ch-img-phrases {
+            width: 100%;
+            max-width: 600px;
+        }
+    }
+
+}
+
+
+@include respond-to(xl2) {
+    .ch-brand-phrases-container {
+        padding: 48px 0px 24px 16px;
+        justify-content: space-between;
+        gap: 8px;
+        .ch-brand-phrases {
+            max-width: 605px;
+        }
+
+        .ch-img-phrases {
+            width: 100%;
+            max-width: 551px;
+        }
+    }
+
+
+    .ch-swiper-phrases {
+        max-width: 530px;
+    }
+}
+
+@include respond-to(xl) {
+    .ch-brand-phrases-container {
+        padding: 48px 0px 24px 16px;
+        justify-content: space-between;
+        gap: 8px;
+        .ch-brand-phrases {
+            max-width: 510px;
+            img {
+                width: 39px;
+                height: 197px;
+            }
+        }
+
+        .ch-img-phrases {
+            width: 100%;
+            max-width: 424px;
+        }
+    }
+
+
+    .ch-swiper-phrases {
+        max-width: 455px;
+
+        swiper-slide {
+            .ch-brand-text {
+                font-size: 40px;
+            }
+        }
+    }
+}
+
+
+@include respond-to(md) {
+    .ch-brand-phrases-container {
+        padding: 48px 16px 32px;
+        justify-content: center;
+        flex-direction: column;
+        gap: 40px;
+
+        .ch-brand-phrases {
+            max-width: 98vw;
+            display: flex;
+            justify-content: center;
+        }
+
+        .ch-img-phrases {
+           border-radius: 32px;
+        }
+        .ch-swiper-phrases {
+            height: auto;
+            max-width: 455px;
+    
+            swiper-slide {
+                .ch-brand-text {
+                    font-size: 32px;
+    
+                }
+            }
+        }
+    }
+}

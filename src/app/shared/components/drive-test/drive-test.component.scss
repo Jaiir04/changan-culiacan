@@ -1,0 +1,79 @@
+@import '../../../../assets/scss/queries';
+
+.ch-drive-test-container {
+    width: 100%;
+    height: fit-content;
+    min-height: 791px;
+    background-image: url("/assets/img/bg-cars.webp");
+    background-repeat: repeat;
+    background-attachment: scroll;
+    background-position: 50% 0%;
+
+    padding: 16px 21px 0px;
+
+
+    gap: 58px;
+
+    .ch-test-drive-text {
+        max-width: 370px;
+        gap: 18px;
+
+        h3 {
+            font-size: 48px;
+        }
+    }
+
+    .ch-form-container {
+        height: 100%;
+        width: 100%;
+        max-width: 644px;
+        min-width: 328px;
+        height: fit-content;
+        min-height: 791px;
+        display: flex;
+        align-items: flex-end;
+
+        .ch-drive-test-form-container {
+            width: 100%;
+            height: fit-content;
+            min-height: 697px;
+            padding: 96px 56px 72px 56px;
+            border-radius: 128px 128px 0px 0px;
+            backdrop-filter: blur(8px);
+
+            .ch-submit-btn {
+                width: 121px;
+            }
+        }
+    }
+
+}
+
+@include respond-to(md) {
+    .ch-drive-test-container {
+        gap: 32px;
+
+        .ch-test-drive-text {
+            max-width: 370px;
+            gap: 18px;
+
+            h3 {
+                font-size: 32px;
+            }
+        }
+
+        .ch-form-container {
+            min-height: 715px;
+
+            .ch-drive-test-form-container {
+                padding: 96px 24px 72px;
+            }
+        }
+
+    }
+}
+
+.mat-mdc-text-field-wrapper {
+    background-color: #59ACFF1A !important;
+  }
+  

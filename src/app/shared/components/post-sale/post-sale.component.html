@@ -1,0 +1,42 @@
+<div class="ch-post-sale-container">
+
+    <ng-container *transloco="let t; prefix: 'POSTSALE'">
+        <div class="flex-row align-center justify-center ch-post-sale-title">
+            <h6 [innerHTML]="t('title')" class="text-center">
+            </h6>
+        </div>
+
+        <div class="ch-post-sale-content flex-wrap">
+            <div class="ch-post-sale-text ch-bg-violet ch-color-white">
+                <div class="ch-service-text-main">
+                    <p class="font-bold-600">
+                        {{t('service')}}
+                    </p>
+                    <p class="ch-color-white mt-8" [innerHTML]="t('text')">
+                    </p>
+                </div>
+
+                <div class="flex-column ch-service-text-secondary">
+                    <div class="flex-row align-center gap-8 ch-phone-content">
+                        <mat-icon svgIcon="icPhone"></mat-icon>
+                        <a [href]="t('phone')" [innerHTML]="t('phoneLabel')">
+                        </a>
+                    </div>
+                    <div class="flex-row align-center gap-8 mt-24">
+                        <mat-icon svgIcon="icTime"></mat-icon>
+                        <p [innerHTML]="t('schedules')"></p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="ch-post-sale-video">
+                <video [src]="itsMobile() ? URLS_VIDEOS.postventa_resp : URLS_VIDEOS.postventa" autoPlay [muted]="true"
+                    loop controlsList="nodownload" playsinline webkit-playsinline>
+                </video>
+            </div>
+        </div>
+
+    </ng-container>
+</div>

@@ -1,0 +1,33 @@
+<div class="ch-car-carousel-item flex-row justify-center align-center gap-32">
+    <img [src]="car.mainImg" [alt]="car.name" />
+
+    <ng-container *transloco="let t; prefix: 'MODELS'">
+        <div class="flex-column ch-car-data gap-16">
+            <div class="ch-car-logo">
+                <img [src]="car.logo" [alt]="car.name">
+            </div>
+
+            <span class="ch-color-blue-dark font-size-24 ch-display-block">
+                {{t('from')}} {{car.price | currency : "MXN" : 'symbol-narrow': '1.2-2'}}
+            </span>
+
+            <button mat-button class="ch-button-outline ch-btn-h40 ch-border-blue-dark ch-bg-blue-dark-opacity ch-color-white ch-button-round ch-btn-video" (click)="showGallery()">
+                {{t('gallery')}}
+                <mat-icon svgIcon="icPlay" iconPositionEnd class="ch-btn-icon"></mat-icon>
+            </button>
+
+            <div class="flex-row gap-24 flex-wrap mt-8 ch-buttons-car">
+                <a mat-button class="ch-btn-h48 ch-button-outline ch-border-blue-dark ch-bg-blue-dark-opacity" [href]="car.technichalFile" target="_blank" [title]="car.name">
+                    {{t('technicalFile')}}
+                    <mat-icon svgIcon="icDownload" iconPositionEnd class="ch-btn-icon"></mat-icon>
+                </a>
+
+                <button mat-flat-button color="primary" class="ch-btn-h48 ch-pulse-btn"  [routerLink]="''" [fragment]="'prueba'">
+                    {{t('driveTest')}}
+                </button>
+            </div>
+        </div>
+    </ng-container>
+
+
+</div>

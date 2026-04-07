@@ -1,0 +1,142 @@
+@import '../../../../assets/scss/queries';
+
+.ch-footer-container-main {
+    .ch-footer-container {
+        width: 100%;
+        height: fit-content;
+        min-height: 281px;
+        background: radial-gradient(120.19% 177.51% at 58.96% 205.83%, #FFFFFF 1.92%, #B3CFE4 32.69%, #708EC9 58.65%, #0B457F 89.42%);
+
+        border-radius: 64px 64px 0px 0px;
+        padding: 32px 16px 16px;
+
+        align-items: center;
+        justify-content: center;
+
+        .ch-footer-top {
+            width: 100%;
+            justify-content: space-evenly;
+            gap: 16px;
+
+            .ch-footer-location {
+                max-width: 312px;
+                gap: 44px;
+
+                mat-icon {
+                    width: 213px;
+                    min-width: 213px;
+                }
+            }
+
+            .ch-footer-schedules {
+                gap: 8px;
+
+                a {
+                    color: white;
+                    font-weight: bold;
+                }
+            }
+
+            .ch-footer-rs {
+                gap: 16px;
+                max-width: 235px;
+            }
+        }
+
+        .ch-footer-bottom {
+            width: 100%;
+            justify-content: space-evenly;
+            margin-top: 46px;
+            gap: 16px;
+        }
+    }
+}
+
+@include respond-to(lg) {
+
+    .ch-footer-container-main {
+        .ch-footer-container {
+  
+            padding: 48px 28px 28px;
+    
+            align-items: center;
+            justify-content: center;
+    
+            .ch-footer-top {
+                width: 100%;
+                justify-content: space-between;
+                gap: 16px;
+    
+                .ch-footer-location {
+                    max-width: 312px;
+                    gap: 16px;
+    
+                    mat-icon {
+                        width: 213px;
+                        min-width: 213px;
+                    }
+                }
+    
+                .ch-footer-schedules {
+                    gap: 8px;
+                    order: 1;
+                }
+    
+                .ch-footer-rs {
+                    gap: 16px;
+                    max-width: 235px;
+                }
+            }
+    
+            .ch-footer-bottom {
+                justify-content: flex-start;
+                margin-top: 46px;
+                gap: 16px;
+            }
+        }
+    }
+}
+
+
+@include respond-to(xs) {
+    .ch-footer-container-main {
+        .ch-footer-container {
+  
+            padding: 48px 16px 28px;
+    
+    
+            .ch-footer-top {
+                width: 100%;
+                justify-content: flex-start;
+                gap: 16px;
+    
+                .ch-footer-location {
+                    max-width: 312px;
+                    gap: 16px;
+    
+                    mat-icon {
+                        width: 213px;
+                        min-width: 213px;
+                    }
+                }
+    
+                .ch-footer-schedules {
+                    gap: 8px;
+                    order: 0;
+                }
+    
+                .ch-footer-rs {
+                    gap: 16px;
+                    max-width: 235px;
+                }
+            }
+    
+            .ch-footer-bottom {
+                justify-content: flex-start;
+                margin-top: 46px;
+                gap: 16px;
+            }
+        }
+    }
+}
+
